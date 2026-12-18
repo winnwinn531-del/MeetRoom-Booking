@@ -1,0 +1,27 @@
+
+[
+    {
+        "id": 1,
+        "nama": "Ruang Meeting A",
+        "kapasitas": 10,
+        "fasilitas": "AC, WiFi, Proyektor, Meja Meeting"
+    },
+    {
+        "id": 2,
+        "nama": "Ruang Meeting B",
+        "kapasitas": 20,
+        "fasilitas": "AC, WiFi, TV, Whiteboard"
+    },
+    {
+        "id": 3,
+        "nama": "Ruang Meeting C",
+        "kapasitas": 30,
+        "fasilitas": "AC, WiFi, Proyektor, Sound System"
+    },
+    {
+        "id": 4,
+        "nama": "Ruang Meeting D",
+        "kapasitas": 5,
+        "fasilitas": "AC, WiFi, Meja Diskusi"
+    }
+]

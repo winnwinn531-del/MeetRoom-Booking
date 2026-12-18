@@ -1,0 +1,382 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5f9;
+    color: #333;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+    background: #19395f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 85px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #ffc94d;
+}
+
+/* BERANDA */
+.hero {
+    min-height: 550px;
+    background: linear-gradient(120deg, #19395f, #287da7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 1100px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 23px;
+    margin-bottom: 40px;
+}
+
+.btn-hero {
+    display: inline-block;
+    background: #ffc94d;
+    color: #19395f;
+    padding: 15px 35px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-hero:hover {
+    background: #f0b72d;
+    transform: translateY(-3px);
+}
+
+/* SECTION */
+.section {
+    padding: 75px 5%;
+    scroll-margin-top: 90px;
+}
+
+.section h2 {
+    font-size: 38px;
+    color: #19395f;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #666;
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+/* KARTU RUANGAN */
+.room-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.room-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+}
+
+.room-card h3 {
+    color: #19395f;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.room-card p {
+    margin-bottom: 16px;
+    color: #555;
+}
+
+.room-card button {
+    background: #19395f;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.room-card button:hover {
+    background: #285783;
+}
+
+/* FORM BOOKING */
+.booking-form {
+    background: white;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+    max-width: 1050px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 19px;
+    font-family: inherit;
+    background: white;
+    color: #222;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #287da7;
+    box-shadow: 0 0 0 3px rgba(40, 125, 167, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn-primary {
+    background: #19395f;
+    color: white;
+    border: none;
+    padding: 18px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #285783;
+}
+
+/* NOTIFIKASI */
+.notification {
+    display: none;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.notification.success {
+    display: block;
+    background: #d4edda;
+    color: #155724;
+}
+
+.notification.error {
+    display: block;
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* TABEL */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 650px;
+}
+
+th {
+    background: #19395f;
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+}
+
+td {
+    padding: 18px 20px;
+    border: 1px solid #ddd;
+}
+
+tr:hover td {
+    background: #f8faff;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-delete:hover {
+    background: #b52a37;
+}
+
+/* FOOTER */
+footer {
+    background: #19395f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+    .room-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        font-size: 16px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        gap: 12px 18px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .room-container {
+        grid-template-columns: 1fr;
+    }
+
+    .room-card {
+        padding: 25px;
+    }
+
+    .booking-form {
+        padding: 25px 18px;
+    }
+
+    .form-group label {
+        font-size: 18px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}

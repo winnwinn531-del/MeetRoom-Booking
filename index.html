@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeetRoom - Booking Ruang Meeting</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#beranda" class="logo">MeetRoom</a>
+
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#ruangan">Daftar Ruangan</a></li>
+                <li><a href="#jadwal">Jadwal</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#data-booking">Data Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BERANDA -->
+        <section id="beranda" class="hero">
+            <div class="hero-content">
+                <h1>Booking Ruang Meeting Lebih Mudah</h1>
+                <p>
+                    Temukan ruang meeting yang nyaman dan sesuai
+                    kebutuhan kegiatan Anda.
+                </p>
+                <a href="#ruangan" class="btn-hero">Lihat Ruangan</a>
+            </div>
+        </section>
+
+        <!-- DAFTAR RUANGAN -->
+        <section id="ruangan" class="section">
+            <h2>Daftar Ruang Meeting</h2>
+            <p class="section-description">
+                Pilih ruangan sesuai kebutuhan Anda.
+            </p>
+
+            <div id="daftar-ruangan" class="room-container">
+                <p>Memuat data ruangan...</p>
+            </div>
+        </section>
+
+        <!-- JADWAL -->
+        <section id="jadwal" class="section">
+            <h2>Jadwal Penggunaan Ruangan</h2>
+            <p class="section-description">
+                Informasi jadwal pemesanan ruang meeting.
+            </p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama Ruangan</th>
+                            <th>Tanggal</th>
+                            <th>Jam</th>
+                            <th>Pemesan</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabel-jadwal">
+                        <tr>
+                            <td colspan="4">Belum ada jadwal pemesanan.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- FORM BOOKING -->
+        <section id="booking" class="section">
+            <h2>Formulir Booking Ruangan</h2>
+            <p class="section-description">
+                Silakan isi formulir untuk memesan ruangan.
+            </p>
+
+            <form id="form-booking" class="booking-form">
+
+                <div class="form-group">
+                    <label for="nama">Nama Pemesan</label>
+                    <input type="text" id="nama"
+                        placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email"
+                        placeholder="Masukkan email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telepon">Nomor Telepon</label>
+                    <input type="tel" id="telepon"
+                        placeholder="Masukkan nomor telepon"
+                        pattern="[0-9+]{10,15}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ruangan-pilihan">Pilih Ruangan</label>
+                    <select id="ruangan-pilihan" required>
+                        <option value="">Pilih ruangan</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Booking</label>
+                    <input type="date" id="tanggal" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="jam">Jam Penggunaan</label>
+                    <input type="time" id="jam" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="keperluan">Keperluan Meeting</label>
+                    <textarea id="keperluan" rows="4"
+                        placeholder="Tuliskan keperluan meeting"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Booking Sekarang
+                </button>
+
+                <div id="notifikasi" class="notification"
+                    role="status" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <!-- DATA BOOKING -->
+        <section id="data-booking" class="section">
+            <h2>Data Pemesanan</h2>
+            <p class="section-description">
+                Daftar seluruh pemesanan ruang meeting.
+            </p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama</th>
+                            <th>Ruangan</th>
+                            <th>Tanggal</th>
+                            <th>Jam</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabel-booking">
+                        <tr>
+                            <td colspan="5">Belum ada pemesanan.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>MeetRoom</h3>
+        <p>Sistem Booking Ruang Meeting</p>
+        <p>Project UAS Pemrograman Web 1</p>
+        <p>&copy; 2026 MeetRoom</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
