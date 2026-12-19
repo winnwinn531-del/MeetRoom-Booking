@@ -53,20 +53,19 @@ MeetRoom/
 
 ### Tampilan Website di Laptop
 
-![Tampilan Website](screenshots/tampilan_laptop/ss1.png)
-![Tampilan Website](screenshots/tampilan_laptop/ss2.png)
-![Tampilan Website](screenshots/tampilan_laptop/ss3.png)
-![Tampilan Website](screenshots/tampilan_laptop/ss4.png)
-![Tampilan Website](screenshots/tampilan_laptop/ss5.png)
-![Tampilan Website](screenshots/tampilan_laptop/ss6.png)
+![Screenshot 1](ss1.png)
+![Screenshot 2](ss2.png)
+![Screenshot 3](ss3.png)
+![Screenshot 4](ss4.png)
+![Screenshot 5](ss5.png)
+![Screenshot 6](ss6.png)
 
 ### Tampilan Website di HP
 
-![Tampilan Website](screenshots/tampilan_hp/foto1.jpeg)
-![Tampilan Website](screenshots/tampilan_hp/foto2.jpeg)
-![Tampilan Website](screenshots/tampilan_hp/foto3.jpeg)
-![Tampilan Website](screenshots/tampilan_hp/foto4.jpeg)
-![Tampilan Website](screenshots/tampilan_hp/foto5.jpeg)
-
+![Foto 1](foto1.jpeg)
+![Foto 2](foto2.jpeg)
+![Foto 3](foto3.jpeg)
+![Foto 4](foto4.jpeg)
+![Foto 5](foto5.jpeg)
 ## Video Tutorial
 Link video tutorial: https://youtu.be/kkGy_Tai5jc
