@@ -69,4 +69,4 @@ MeetRoom/
 ![Tampilan Website](screenshots/tampilan_hp/foto5.jpeg)
 
 ## Video Tutorial
-Link video tutorial: [Isi link video setelah diunggah]
+Link video tutorial: https://youtu.be/kkGy_Tai5jc
